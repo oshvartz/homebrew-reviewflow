@@ -4,8 +4,6 @@
 
 A client-side GitHub PR review tool with an IDE-like layout. Runs as a native desktop app on macOS with an encrypted vault that stores your tokens behind a master password.
 
-![reviewFlow teaser](screenshots/reviewflow-teaser.gif)
-
 ## Video tour
 
 Install, GitHub hosts, search, Markdown comments and more, in under two minutes (with sound):
