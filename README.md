@@ -6,6 +6,12 @@ A client-side GitHub PR review tool with an IDE-like layout. Runs as a native de
 
 ![reviewFlow teaser](screenshots/reviewflow-teaser.gif)
 
+## Video tour
+
+Install, GitHub hosts, search, Markdown comments and more, in under two minutes (with sound):
+
+https://github.com/user-attachments/assets/a05c73d1-9714-4a73-807e-f1a4e3503ff3
+
 ## Features
 
 - **IDE-Style Layout** — Activity rail (Files, Conversation, History, Checks, Inbox), resizable sidebar, diff viewer, and PR details panel
