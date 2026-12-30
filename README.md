@@ -8,7 +8,7 @@ A client-side GitHub PR review tool with an IDE-like layout. Runs as a native de
 
 ## Features
 
-- **IDE-Style Layout** — Activity rail (Files, Conversation, History, Assistant, Inbox), resizable sidebar, diff viewer, and PR details panel
+- **IDE-Style Layout** — Activity rail (Files, Conversation, History, Checks, Inbox), resizable sidebar, diff viewer, and PR details panel
 - **PR Inbox** — Incoming, outgoing, and involved PRs in one place, with a repo filter (`⌘5` or `I`)
 - **Diff Viewer** — Unified or side-by-side diffs with syntax highlighting, inline commenting, change-by-change navigation, in-file search (`⌘F` pre-fills the selected text), and copy-file-to-clipboard
 - **Markdown Preview** — Changed Markdown files render as a preview you can comment on directly, block by block
@@ -17,8 +17,8 @@ A client-side GitHub PR review tool with an IDE-like layout. Runs as a native de
 - **Comment Threads** — Reply, resolve, and jump from any comment straight to its line in the code; outdated comments are grouped separately
 - **Reviewer Filtering** — Filter comments and history by contributor
 - **Extensionless File Support** — Diff viewer previews extensionless text files (e.g. `Makefile`, `Dockerfile`)
-- **Assistant tab (experimental)** — AI-assisted review via AWS Bedrock or an OpenAI-compatible endpoint (feature is still in active development)
-- **Keyboard Shortcuts** — `⌘K` open PR, `⌘1`–`⌘5` switch views, `⌘⏎` submit review (see **? Shortcuts** in the status bar)
+- **Checks** — CI results for the PR, with failing checks first (`⌘6`)
+- **Keyboard Shortcuts** — `⌘K` open PR, `⌘1`–`⌘6` switch views, `⌘⏎` submit review (see **? Shortcuts** in the status bar)
 - **Encrypted Vault** — AES-256-GCM encryption with Argon2 key derivation; unlocked with a master password
 - **Multi-Host Support** — Store PAT tokens for multiple GitHub instances (github.com + Enterprise) in one vault
 - **Persistent Login** — Vault auto-unlocks on app restart after entering your master password once

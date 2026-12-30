@@ -1,6 +1,6 @@
 cask "reviewflow" do
-  version "3.4.0"
-  sha256 "6e978e01f94e575b5a24d82e64a3ea6f5d09a52ab88cf2b2dcff175ffafccc5d"
+  version "3.4.1"
+  sha256 "519186a2200d609cd592591d345085c9392c40612525d917c665c8dff62e9110"
 
   url "https://github.com/oshvartz/homebrew-reviewflow/releases/download/v#{version}/reviewFlow_#{version}_aarch64.dmg"
 
