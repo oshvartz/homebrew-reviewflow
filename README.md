@@ -26,15 +26,26 @@ A client-side GitHub PR review tool with an IDE-like layout. Runs as a native de
 
 ## Install + First Launch
 
-The app is not notarized (no Apple Developer certificate), so run this once after install:
-
 ```bash
 brew tap oshvartz/reviewflow
 brew install --cask reviewflow
-xattr -cr /Applications/reviewFlow.app
 ```
 
 Then open **reviewFlow.app** from Applications (or Spotlight).
+
+### What the install does
+
+Homebrew removes the macOS **quarantine flag** from `reviewFlow.app` after every install and upgrade. It runs this for you:
+
+```bash
+xattr -dr com.apple.quarantine /Applications/reviewFlow.app
+```
+
+- **Why:** the app is not notarized (no paid Apple Developer certificate). macOS flags every downloaded app, and while the flag is there it blocks reviewFlow on first launch or opens it to a blank window.
+- **What it means for you:** macOS will not show its usual "downloaded from the internet" warning for reviewFlow, so install it only if you trust this source. Homebrew still checks the download against the SHA-256 in the cask.
+- **What it does not touch:** only this flag, on this app. No system-wide security setting changes.
+
+If the app is still blocked or opens blank, macOS did not let Homebrew make the change. Run the command above yourself.
 
 ## First-Time Setup
 
